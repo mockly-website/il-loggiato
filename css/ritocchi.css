@@ -29,3 +29,22 @@
 [hidden] { display: none !important; }
 .hero .btn--ghost { color: #e2c595; border-color: rgba(226, 197, 149, .7); }
 .footer__tag, .footer__col li, .footer__col a, .footer__legal, .footer p { color: #c9b89f; }
+
+/* Revisione 19/11/2026 (Noah) */
+/* Titolo della prima schermata: le lettere con la coda (g) non vengono più tagliate */
+.hero__title { line-height: 0.86; font-size: clamp(3.6rem, 13vw, 10rem); }
+.title-line { padding-block: 0.02em 0.2em; }
+/* Bottoni più grandi e leggibili */
+.btn { font-size: 0.95rem; font-weight: 600; letter-spacing: 0.14em; }
+.btn--small { font-size: 0.875rem; }
+.hero .btn--ghost { color: #f4e9d8; border: 2px solid #e2c595; background: rgba(20, 11, 7, 0.45); }
+.hero .btn--ghost:hover { background: #e2c595; color: #171006; }
+@media (max-width: 380px) {
+  .btn { letter-spacing: .08em; padding-inline: 1.2rem; font-size: 0.875rem; }
+  .hero__kicker::after { display: none; }
+}
+@media (max-width: 380px) {
+  .logo__img { font-size: 1.05rem !important; }
+  .wine-item { flex-wrap: wrap; }
+  .wine-item em { white-space: normal; }
+}
