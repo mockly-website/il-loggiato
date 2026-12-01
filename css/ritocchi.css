@@ -48,3 +48,9 @@
   .wine-item { flex-wrap: wrap; }
   .wine-item em { white-space: normal; }
 }
+
+/* Al posto della mappa di Google incorporata: un collegamento, così aprendo
+   la pagina non parte nessuna richiesta verso Google. */
+.map-link { display: grid; place-content: center; gap: 0.4rem; box-sizing: border-box; min-height: 220px; padding: 1.5rem; background: #efe4cd; color: #2e2213; font-size: 1.25rem; font-weight: 600; text-align: center; text-decoration: underline; text-underline-offset: 0.25em; }
+.map-link span { font-size: 0.9375rem; font-weight: 400; }
+.map-link:focus-visible { outline: 3px solid #824328; outline-offset: -8px; }
